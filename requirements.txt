@@ -1,0 +1,29 @@
+# ===========================================
+# AireLima - Dependencias del proyecto
+# Curso: Lenguaje de Ciencia de Datos II
+# ===========================================
+
+# --- Manipulación de datos ---
+pandas==2.2.2
+numpy==1.26.4
+
+# --- Ingesta de datos ---
+requests==2.32.3          # Cliente HTTP para APIs
+beautifulsoup4==4.12.3    # Web Scraping (HTML parsing)
+lxml==5.2.2               # Parser rápido para BeautifulSoup
+
+# --- Almacenamiento optimizado ---
+pyarrow==16.1.0           # Soporte para formato Parquet
+
+# --- Variables de entorno ---
+python-dotenv==1.0.1      # Cargar API keys desde .env
+
+# --- Data App ---
+streamlit==1.36.0         # Framework de la Data App
+
+# --- Visualizaciones ---
+plotly==5.22.0            # Gráficos interactivos
+pydeck==0.9.1             # Mapas interactivos
+
+# --- Utilidades ---
+tqdm==4.66.4              # Barras de progreso para iteraciones

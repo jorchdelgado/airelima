@@ -1,0 +1,44 @@
+# ===========================================
+# .gitignore - AireLima
+# ===========================================
+
+# Variables de entorno (contienen API keys)
+.env
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Datos crudos pesados (opcional, según el caso)
+# data/raw/*.json
+
+# Notebooks - checkpoints
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
+logs/

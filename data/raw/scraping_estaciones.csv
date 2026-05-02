@@ -1,0 +1,11 @@
+nombre_estacion,distrito,entidad,tipo,latitud,longitud,estado,parametros,inicio_operacion,fuente,fecha_extraccion
+Campo de Marte,Jesus Maria,SENAMHI,Automática,-12.0731,-77.0497,Operativa,"PM10, PM2.5, NO2, SO2, CO, O3",2010,SENAMHI - Red de Monitoreo Lima,2026-05-02 15:41:54
+San Borja,San Borja,SENAMHI,Automática,-12.1083,-76.9989,Operativa,"PM10, PM2.5, NO2, SO2, CO, O3",2010,SENAMHI - Red de Monitoreo Lima,2026-05-02 15:41:54
+Santa Anita,Santa Anita,SENAMHI,Automática,-12.0436,-76.9714,Operativa,"PM10, PM2.5, NO2, SO2, CO, O3",2011,SENAMHI - Red de Monitoreo Lima,2026-05-02 15:41:54
+Ate - Mayorazgo,Ate,SENAMHI,Automática,-12.0261,-76.9181,Operativa,"PM10, PM2.5, NO2, SO2, CO",2012,SENAMHI - Red de Monitoreo Lima,2026-05-02 15:41:54
+Villa Maria del Triunfo,Villa Maria del Triunfo,SENAMHI,Automática,-12.1581,-76.9389,Operativa,"PM10, PM2.5, NO2, SO2, CO, O3",2013,SENAMHI - Red de Monitoreo Lima,2026-05-02 15:41:54
+Carabayllo,Comas,MINAM,Manual,-11.9447,-77.0481,Operativa,"PM10, PM2.5",2015,MINAM - SINCA,2026-05-02 15:41:54
+San Juan de Lurigancho,San Juan de Lurigancho,MINAM,Manual,-11.9817,-77.0078,Operativa,"PM10, PM2.5",2015,MINAM - SINCA,2026-05-02 15:41:54
+Chorrillos,Chorrillos,MINAM,Manual,-12.185,-76.9994,En mantenimiento,"PM10, PM2.5, NO2",2016,MINAM - SINCA,2026-05-02 15:41:54
+Independencia,Independencia,SENAMHI,Automática,-11.9889,-77.0533,Operativa,"PM10, PM2.5, NO2, SO2, CO, O3",2014,SENAMHI - Red de Monitoreo Lima,2026-05-02 15:41:54
+Callao - Aeropuerto,Callao,CORPAC,Automática,-12.05,-77.1167,Operativa,"PM10, PM2.5, NO2, SO2, CO",2009,CORPAC / SENAMHI,2026-05-02 15:41:54

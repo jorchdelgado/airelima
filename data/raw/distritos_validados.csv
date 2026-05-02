@@ -1,0 +1,26 @@
+distrito,latitud,longitud,poblacion,area_km2,zona,densidad_pob,tamano_distrito,fecha_carga
+Miraflores,-12.1191,-77.0349,99337,9.62,Centro,10326.1,Pequeño,2026-05-02
+San Isidro,-12.0972,-77.0369,60735,11.1,Centro,5471.6,Pequeño,2026-05-02
+Surco,-12.145,-76.9967,357648,34.75,Centro,10292.0,Grande,2026-05-02
+San Borja,-12.1083,-76.9989,113247,9.96,Centro,11370.2,Mediano,2026-05-02
+La Molina,-12.0867,-76.9472,140679,65.75,Este,2139.6,Mediano,2026-05-02
+Ate,-12.0261,-76.9181,599196,77.72,Este,7709.7,Muy grande,2026-05-02
+Santa Anita,-12.0436,-76.9714,196214,10.69,Este,18354.9,Mediano,2026-05-02
+San Juan de Lurigancho,-11.9817,-77.0078,1117629,131.25,Este,8515.3,Muy grande,2026-05-02
+San Miguel,-12.0775,-77.0925,135506,10.72,Oeste,12640.5,Mediano,2026-05-02
+Magdalena del Mar,-12.0908,-77.0708,60290,3.61,Oeste,16700.8,Pequeño,2026-05-02
+Pueblo Libre,-12.0769,-77.0633,83323,4.38,Oeste,19023.5,Pequeño,2026-05-02
+Jesus Maria,-12.0731,-77.0497,75359,4.57,Centro,16489.9,Pequeño,2026-05-02
+Lince,-12.0858,-77.0356,54711,3.03,Centro,18056.4,Pequeño,2026-05-02
+Barranco,-12.1411,-77.0211,34378,3.33,Centro,10323.7,Pequeño,2026-05-02
+Chorrillos,-12.185,-76.9994,329660,38.94,Sur,8465.8,Grande,2026-05-02
+San Juan de Miraflores,-12.1583,-76.9714,404001,23.98,Sur,16847.4,Grande,2026-05-02
+Villa El Salvador,-12.2128,-76.9358,393254,35.46,Sur,11090.1,Grande,2026-05-02
+Villa Maria del Triunfo,-12.1581,-76.9389,461704,70.57,Sur,6542.5,Grande,2026-05-02
+Comas,-11.9447,-77.0481,520450,48.75,Norte,10675.9,Muy grande,2026-05-02
+Los Olivos,-11.9778,-77.0708,371229,18.25,Norte,20341.3,Grande,2026-05-02
+Independencia,-11.9889,-77.0533,211360,14.56,Norte,14516.5,Mediano,2026-05-02
+San Martin de Porres,-12.0236,-77.0822,654083,36.91,Norte,17721.0,Muy grande,2026-05-02
+Cercado de Lima,-12.0464,-77.0428,268352,21.98,Centro,12208.9,Mediano,2026-05-02
+Rimac,-12.0286,-77.0339,164911,11.87,Centro,13893.1,Mediano,2026-05-02
+Callao,-12.05,-77.1167,451260,45.65,Callao,9885.2,Grande,2026-05-02
